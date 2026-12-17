@@ -13,7 +13,7 @@ on:
 jobs:
   validate:
     name: Validate Helm Chart
-    runs-on: runs-on=${{ github.run_id }}/runner=4cpu-linux-x64/cache=/var/cache/magic/extras=magic-cache
+    runs-on: runs-on=${{ github.run_id }}/runner=4cpu-linux-x64
 
     steps:
       - name: Checkout code
